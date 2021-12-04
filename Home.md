@@ -20,6 +20,6 @@ Start Screen
 
 ## **WoW Factor**
 ### Two Player
-The game comes with the option of being played with one or two players. This can be done by selecting either 1 or 2 players at the Start Screen
+The game comes with the option of being played with one or two players. This can be done by selecting either Single or Multiplayer at the Start Screen
 
 
