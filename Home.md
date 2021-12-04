@@ -24,5 +24,5 @@ The game comes with the option of being played with one or two players. This can
 
 ### Screencaps
 
-![](https://imgur.com/xRgywkQ)
+![Ingame Action](https://imgur.com/xRgywkQ)
 ![](https://imgur.com/y13u20t)
