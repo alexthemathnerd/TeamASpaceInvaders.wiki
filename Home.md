@@ -22,4 +22,7 @@ Start Screen
 ### Two Player
 The game comes with the option of being played with one or two players. This can be done by selecting either Single or Multiplayer at the Start Screen
 
+### Screencaps
 
+![](https://imgur.com/xRgywkQ)
+![](https://imgur.com/y13u20t)
