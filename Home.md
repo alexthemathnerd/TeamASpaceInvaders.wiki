@@ -5,7 +5,7 @@ This Repository contains a recreation of the popular 1978 game Space Invaders by
 Controls 
 Player 1: Up-Arrow: Shoot, Left-Arrow: Move Left, Right Arrow: Move Right
 
-Player 2: W-Key: Shoot, A-Key:Move Left, D-key :Move Right
+Player 2: W-Key: Shoot, A-Key: Move Left, D-key: Move Right
 ## Contributions
 ### Alexander Schmidt
 Ship Factory 
@@ -13,6 +13,7 @@ Shooting While Moving
 Multiple Levels
 Highscore Board
 Shields
+Two-Player Functionality
 
 ### Anton Maynard
 Sound
