@@ -1,0 +1,25 @@
+# Space Invaders
+This Repository contains a recreation of the popular 1978 game Space Invaders by Alexander Schmidt and Anton Maynard for CS3201 created.
+
+## Contributions
+### Alexander Schmidt
+Ship Factory 
+Shooting While Moving
+Multiple Levels
+Highscore Board
+Shields
+
+### Anton Maynard
+Sound
+Bonus Enemy ship
+Power up
+Differing Movement Patterns
+Shoot At Player
+Start Screen
+
+
+## **WoW Factor**
+### Two Player
+The game comes with the option of being played with one or two players. This can be done by selecting either 1 or 2 players at the Start Screen
+
+
