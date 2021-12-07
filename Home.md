@@ -18,7 +18,7 @@ Two-Player Functionality
 ### Anton Maynard
 Sound
 Bonus Enemy ship
-Power up
+Power up (Player can shoot double the amount of bullets)
 Differing Movement Patterns
 Shoot At Player
 Start Screen
